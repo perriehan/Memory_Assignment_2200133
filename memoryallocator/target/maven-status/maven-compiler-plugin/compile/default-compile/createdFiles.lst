@@ -1,0 +1,13 @@
+com\memory\GUI\PrimaryController.class
+com\memory\GUI\PrimaryController$FirstFitAllocation.class
+com\memory\Model\Memory.class
+com\memory\GUI\App.class
+module-info.class
+com\memory\Model\Process.class
+com\memory\Algorithms\BestFit.class
+com\memory\GUI\PrimaryController$BestFitAllocation.class
+com\memory\Model\SegmentAllocation.class
+com\memory\Algorithms\FirstFit.class
+com\memory\Model\Hole.class
+com\memory\GUI\PrimaryController$SegmentTableRow.class
+com\memory\Algorithms\Deallocator.class
